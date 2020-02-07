@@ -23,7 +23,16 @@ ny=394                       # number of j ocn gridpoints (latitudes)
 ```
 ### scripdir
 ### popgridfile
+Location of `horiz_grid_plioenh_070820.ieeer8`. Usually just:
+```bash
+popgridfile=${gen_mapping_files}/horiz_grid_plioenh_070820.ieeer8
+```
+
 ### kmtgridfile
+Location of `topography_plio_enh_gx1v6_190619.CESM2_modMed.ieeei4`. Usually just:
+```bash
+kmtgridfile=${gen_mapping_files}/topography_plio_enh_gx1v6_190619.CESM2_modMed.ieeei4
+```
 ### ocngridname
 ### DATE
 ### ocnres
