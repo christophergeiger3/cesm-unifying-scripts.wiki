@@ -55,3 +55,6 @@ For example,
 ocnres='gx1v6plioenh'
 ocngridfile=${ocnres}_${DATE}.nc
 ```
+
+### output_folder
+### log_folder
