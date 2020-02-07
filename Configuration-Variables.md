@@ -35,5 +35,10 @@ kmtgridfile=${gen_mapping_files}/topography_plio_enh_gx1v6_190619.CESM2_modMed.i
 ```
 ### ocngridname
 ### DATE
+This date will be used in the names of the generated files. Must be in the format `YYMMDD`.
+For example,
+```bash
+DATE=$(date +%y%m%d)  # Sets DATE to the current day
+```
 ### ocnres
 ### ocngridfile
