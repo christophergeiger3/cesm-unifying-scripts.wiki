@@ -22,6 +22,11 @@ nx=320                       # number of i ocn gridpoints (longitudes)
 ny=394                       # number of j ocn gridpoints (latitudes)
 ```
 ### scripdir
+Default:
+```bash
+scripdir=/gpfs/fs1/p/cgd/ccr/people/ranfeng/plio_bnd/PlioMIP_enh/cpl_mapping/scrip1.4/
+```
+
 ### popgridfile
 Location of `horiz_grid_plioenh_070820.ieeer8`. Usually just:
 ```bash
@@ -34,11 +39,19 @@ Location of `topography_plio_enh_gx1v6_190619.CESM2_modMed.ieeei4`. Usually just
 kmtgridfile=${gen_mapping_files}/topography_plio_enh_gx1v6_190619.CESM2_modMed.ieeei4
 ```
 ### ocngridname
+Default:
+```bash
+ocngridname='plio_enh'
+```
 ### DATE
 This date will be used in the names of the generated files. Must be in the format `YYMMDD`.
 For example,
 ```bash
 DATE=$(date +%y%m%d)  # Sets DATE to the current day
 ```
-### ocnres
 ### ocngridfile
+For example,
+```bash
+ocnres='gx1v6plioenh'
+ocngridfile=${ocnres}_${DATE}.nc
+```
