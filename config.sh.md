@@ -35,3 +35,5 @@ ocnres='gx1v6plioenh'
 ocngridfile=${ocnres}_${DATE}.nc
 ```
 in this file, `cesm_root`, `gen_mapping_files`, and other variables will be loaded into the Makefile when `./config.sh` is run.
+
+See 'Configuration Variables' in the sidebar for more info.
